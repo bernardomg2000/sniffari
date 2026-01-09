@@ -1,0 +1,75 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f6e3c2;
+    color: #333;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #f6e3c2;
+}
+
+.hero h1 {
+    font-size: 52px;
+    letter-spacing: 3px;
+}
+
+.auth-buttons a {
+    margin: 10px;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 30px;
+    background-color: #333;
+    color: white;
+    font-weight: bold;
+}
+
+.auth-buttons .registo {
+    background-color: #c49a6c;
+}
+
+.booking, .lista {
+    background-color: white;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #333;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+}
+
+/* LOGIN */
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 320px;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>SNIFFARI – Bem-estar Animal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+    <h1>SNIFFARI 🐾</h1>
+    <p>Booking de serviços para o bem-estar animal</p>
+
+    <div class="auth-buttons">
+        <a href="login.html">Login</a>
+        <a href="login.html" class="registo">Registo</a>
+    </div>
+</header>
+
+<section class="booking">
+    <h2>Reserva de Serviço</h2>
+
+    <form id="formReserva">
+        <input type="text" id="tutor" placeholder="Nome do Tutor" required>
+
+        <input type="text" id="animal" placeholder="Nome do Animal" required>
+
+        <select id="especie" required>
+            <option value="">Espécie</option>
+            <option>Cão</option>
+            <option>Gato</option>
+            <option>Coelho</option>
+            <option>Ave</option>
+            <option>Outro</option>
+        </select>
+
+        <select id="servico" required>
+            <option value="">Serviço</option>
+            <option>Veterinário</option>
+            <option>Grooming</option>
+            <option>Centro de Dia</option>
+            <option>Acolhimento</option>
+        </select>
+
+        <input type="date" id="data" required>
+
+        <button type="submit">Confirmar Reserva</button>
+    </form>
+</section>
+
+<section class="lista">
+    <h2>Reservas Efetuadas</h2>
+    <div id="reservas">
+        <p>Nenhuma reserva ainda.</p>
+    </div>
+</section>
+
+<footer>
+    <p>📞 253 535 475 · ✉️ info@sniffari.com</p>
+    <p>Avenida de Londres, nº 424 · Guimarães</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
